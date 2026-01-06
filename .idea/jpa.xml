@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="PersistenceUnitSettings">
+    <persistence-units>
+      <persistence-unit moduleName="assesment" name="assesment" framework="Spring Data JDBC" ormUnit="assesment" defaultDataSourceId="d66753d1-41d9-492c-b1dd-63c7cd90d9d9" />
+    </persistence-units>
+  </component>
+</project>

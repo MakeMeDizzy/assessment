@@ -1,0 +1,5 @@
+databaseChangeLog:
+  - include:
+      file: db/changelog/create_table_messages.sql
+  - include:
+      file: db/changelog/alter_table_message.sql

@@ -1,0 +1,2 @@
+ALTER TABLE message
+    ALTER COLUMN version SET DEFAULT 0;
